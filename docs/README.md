@@ -8,6 +8,7 @@ If a guide conflicts with `TERAX.md`, `TERAX.md` wins.
 
 - [TERAX.md](../TERAX.md) - the architecture source of truth; read this first
 - [CONTRIBUTING.md](../CONTRIBUTING.md) - how to contribute, quality bar, project layout
+- [Terax specification](terax-ai-specs.md) - consolidated product and technical spec: scope, subsystems, IPC surface, persistence, security, performance budgets, quality gates
 
 ## Architecture guides
 
