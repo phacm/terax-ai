@@ -8,6 +8,8 @@ If a guide conflicts with `TERAX.md`, `TERAX.md` wins.
 
 - [TERAX.md](../TERAX.md) - the architecture source of truth; read this first
 - [CONTRIBUTING.md](../CONTRIBUTING.md) - how to contribute, quality bar, project layout
+- [High-Level Design](high-level-design.md) - comprehensive architecture and high-level design overview
+
 
 ## Architecture guides
 
